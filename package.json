@@ -3,9 +3,9 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "tinacms dev -c \"next dev\"",
-    "build": "tinacms build && next build",
-    "start": "tinacms build && next start",
+    "dev": "node init && tinacms dev -c \"next dev\"",
+    "build": "node init && tinacms build && next build",
+    "start": "node init && tinacms build && next start",
     "lint": "next lint"
   },
   "dependencies": {
@@ -17,7 +17,7 @@
     "tinacms": "^1.2.0"
   },
   "devDependencies": {
-    "@tinacms/cli": "^1.1.0",
+    "@tinacms/cli": "^1.5.16",
     "eslint": "7",
     "eslint-config-next": "12.0.3"
   }
